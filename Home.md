@@ -32,7 +32,6 @@ https://www.youtube.com/watch?v=MpUDxj8r1oI
 https://youtu.be/rE4x1XCQsVo
 ## Tryable concept
 - [Speed Reader VR](https://youtu.be/gpJsfSuBVSA)
-
 - Big Screen
 [![Default Alt](https://s2982.pcdn.co/wp-content/uploads/2018/02/reading-night-shift-in-vr-e1519697093713.png)](https://bookriot.com/2018/03/10/reading-in-virtual-reality-the-good-and-not-so-good/)
 ### Concept
@@ -67,3 +66,10 @@ https://youtu.be/vMabX1xAgW0
 [![Default Alt](https://img.youtube.com/vi/t6HZ2MknAIY/_maxresdefault.jpg)](https://youtu.be/t6HZ2MknAIY)  
 https://youtu.be/t6HZ2MknAIY
 BR ?
+
+
+-------------
+# Not on go
+- [Vive Paper](http://www.vivepaper.com/en.html)
+[![Default Alt](https://img.youtube.com/vi/Cfxu9dDliI4/_maxresdefault.jpg)](https://www.youtube.com/watch?v=Cfxu9dDliI4)  
+https://www.youtube.com/watch?v=Cfxu9dDliI4
