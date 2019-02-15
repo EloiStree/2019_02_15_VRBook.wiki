@@ -27,7 +27,9 @@ https://youtu.be/2YH5vUxDEz8
 - [MadeFire](https://www.oculus.com/experiences/gear-vr/1214584621926197/)
 [![Default Alt](https://img.youtube.com/vi/MpUDxj8r1oI/maxresdefault.jpg)](https://www.youtube.com/watch?v=MpUDxj8r1oI)  
 https://www.youtube.com/watch?v=MpUDxj8r1oI
-
+- VR Book Reader (web)
+[![Default Alt](https://img.youtube.com/vi/rE4x1XCQsVo/maxresdefault.jpg)](https://youtu.be/rE4x1XCQsVo)  
+https://youtu.be/rE4x1XCQsVo
 ## Tryable concept
 - [Speed Reader VR](https://youtu.be/gpJsfSuBVSA)
 
