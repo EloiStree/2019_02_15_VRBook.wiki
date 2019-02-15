@@ -7,7 +7,7 @@ Some people across the world observe that a good part of them are able to read i
 ## WIP Research
 ### Google
 - [Read in VR](https://www.google.com/search?ei=l8hmXKSDJMTGwAKLnKeIDw&q=read+book+in+vr&oq=read+book+in+vr&gs_l=psy-ab.3..33i22i29i30l10.3986.6438..6537...0.0..0.180.1931.2j12......0....1..gws-wiz.......0i67j0i131j0j35i39j0i131i67j0i10j0i20i263j0i22i30j0i19.ZNY4tuq_oG4)
-  - Blog: [1](https://goodereader.com/blog/e-book-news/will-vr-be-the-future-of-reading)
+  - Blog: [1](https://goodereader.com/blog/e-book-news/will-vr-be-the-future-of-reading); [Good and not so Good](https://bookriot.com/2018/03/10/reading-in-virtual-reality-the-good-and-not-so-good/)
   - [What would be solution](https://www.reddit.com/r/oculus/comments/4pxbhd/easiest_and_best_way_to_read_ebooks_in_vr/)
     - Virual Desktop ? [o]
   - [Kindle in VR](https://www.google.com/search?q=kindle+in+vr&oq=kindle+in+vr&aqs=chrome..69i57j69i60j0l4.1643j0j4&sourceid=chrome&ie=UTF-8)
@@ -33,7 +33,8 @@ https://youtu.be/rE4x1XCQsVo
 ## Tryable concept
 - [Speed Reader VR](https://youtu.be/gpJsfSuBVSA)
 
-
+- Big Screen
+[![Default Alt](https://s2982.pcdn.co/wp-content/uploads/2018/02/reading-night-shift-in-vr-e1519697093713.png)]([![Default Alt](https://s2982.pcdn.co/wp-content/uploads/2018/02/reading-night-shift-in-vr-e1519697093713.png)](http://eloistree.com))
 ### Concept
 - Just a part of the video is on the subject  
 [![Default Alt](https://img.youtube.com/vi/VUIs-wdK9FU/maxresdefault.jpg)](https://youtu.be/VUIs-wdK9FU?t=82)  
