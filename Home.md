@@ -34,7 +34,7 @@ https://youtu.be/rE4x1XCQsVo
 - [Speed Reader VR](https://youtu.be/gpJsfSuBVSA)
 
 - Big Screen
-[![Default Alt](https://s2982.pcdn.co/wp-content/uploads/2018/02/reading-night-shift-in-vr-e1519697093713.png)]([![Default Alt](https://s2982.pcdn.co/wp-content/uploads/2018/02/reading-night-shift-in-vr-e1519697093713.png)](http://eloistree.com))
+[![Default Alt](https://s2982.pcdn.co/wp-content/uploads/2018/02/reading-night-shift-in-vr-e1519697093713.png)](https://bookriot.com/2018/03/10/reading-in-virtual-reality-the-good-and-not-so-good/)
 ### Concept
 - Just a part of the video is on the subject  
 [![Default Alt](https://img.youtube.com/vi/VUIs-wdK9FU/maxresdefault.jpg)](https://youtu.be/VUIs-wdK9FU?t=82)  
