@@ -71,5 +71,5 @@ BR ?
 -------------
 # Not on go
 - [Vive Paper](http://www.vivepaper.com/en.html)
-[![Default Alt](https://img.youtube.com/vi/Cfxu9dDliI4/_maxresdefault.jpg)](https://www.youtube.com/watch?v=Cfxu9dDliI4)  
+[![Default Alt](https://img.youtube.com/vi/Cfxu9dDliI4/maxresdefault.jpg)](https://www.youtube.com/watch?v=Cfxu9dDliI4)  
 https://www.youtube.com/watch?v=Cfxu9dDliI4
